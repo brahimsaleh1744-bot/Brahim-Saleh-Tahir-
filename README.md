@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/GUI-Tkinter-ff6f00" alt="Tkinter">
   <img src="https://img.shields.io/badge/joueurs-2-43a047" alt="2 joueurs">
-  <img src="https://img.shields.io/badge/Université-Bordeaux%20L1-1e88e5" alt="L1 Bordeaux">
+  <img src="https://img.shields.io/badge/Université%20de%20Bordeaux-MIASHS-1e88e5" alt="MIASHS Bordeaux">
 </p>
 
 <h3 align="center">Inonde le plateau de ta couleur avant ton adversaire 🌊</h3>
@@ -83,6 +83,8 @@ flood-game/
 
 ## 👤 Auteur
 
-**Brahim Saleh Tahir**, Licence 1 Informatique, Université de Bordeaux (2024-2025)
+**Brahim Saleh Tahir**, étudiant en L3 MIASHS à l'Université de Bordeaux.
+
+Ce projet a été réalisé en L1 MIASHS (2024-2025), dans le cadre du cours d'informatique.
 
 Projet réalisé à partir du squelette et de la bibliothèque `ezTK` de **Christophe Schlick**.
